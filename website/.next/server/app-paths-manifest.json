@@ -1,0 +1,12 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/auth/confirm/page": "app/auth/confirm/page.js",
+  "/auth/reset/page": "app/auth/reset/page.js",
+  "/page": "app/page.js",
+  "/privacy/page": "app/privacy/page.js",
+  "/report-bug/page": "app/report-bug/page.js",
+  "/delete-account/page": "app/delete-account/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/terms/page": "app/terms/page.js",
+  "/support/page": "app/support/page.js"
+}

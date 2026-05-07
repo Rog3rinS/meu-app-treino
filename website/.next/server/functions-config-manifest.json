@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "functions": {
+    "/contact": {},
+    "/report-bug": {},
+    "/delete-account": {},
+    "/terms": {},
+    "/privacy": {},
+    "/support": {}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "cli": {
+    "version": ">= 8.0.0"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "APP_ANDROID_PACKAGE": "com.neverdrop.app"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "APP_ANDROID_PACKAGE": "com.neverdrop.app"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "APP_ANDROID_PACKAGE": "com.neverdrop.app"
+      }
+    }
+  }
+}

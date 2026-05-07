@@ -1,0 +1,12 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/auth/confirm/page": "/auth/confirm",
+  "/auth/reset/page": "/auth/reset",
+  "/page": "/",
+  "/privacy/page": "/privacy",
+  "/report-bug/page": "/report-bug",
+  "/delete-account/page": "/delete-account",
+  "/contact/page": "/contact",
+  "/terms/page": "/terms",
+  "/support/page": "/support"
+}

@@ -1,0 +1,2719 @@
+{
+  "results": {
+    "total": 300,
+    "mapped": 300,
+    "withBothImages": 300,
+    "withOneImage": 0,
+    "noImages": 0,
+    "notMapped": 0
+  },
+  "details": {
+    "mapped": [
+      {
+        "id": "abdominal_bicicleta",
+        "folders": 1
+      },
+      {
+        "id": "abdominal_bola",
+        "folders": 2
+      },
+      {
+        "id": "abdominal_corda",
+        "folders": 1
+      },
+      {
+        "id": "abdominal_infra",
+        "folders": 1
+      },
+      {
+        "id": "abdominal_maquina",
+        "folders": 1
+      },
+      {
+        "id": "abdominal_obliquo",
+        "folders": 2
+      },
+      {
+        "id": "abdominal_rodinha",
+        "folders": 4
+      },
+      {
+        "id": "abdominal_supra",
+        "folders": 1
+      },
+      {
+        "id": "abdominal_twist",
+        "folders": 2
+      },
+      {
+        "id": "abducao_quadril",
+        "folders": 1
+      },
+      {
+        "id": "abdutora",
+        "folders": 1
+      },
+      {
+        "id": "aducao_quadril",
+        "folders": 1
+      },
+      {
+        "id": "adutora",
+        "folders": 1
+      },
+      {
+        "id": "afundo",
+        "folders": 1
+      },
+      {
+        "id": "afundo_caminhada",
+        "folders": 1
+      },
+      {
+        "id": "afundo_cruzado",
+        "folders": 1
+      },
+      {
+        "id": "afundo_elevado",
+        "folders": 1
+      },
+      {
+        "id": "afundo_reverso_halteres",
+        "folders": 1
+      },
+      {
+        "id": "agachamento_bulgaro",
+        "folders": 1
+      },
+      {
+        "id": "agachamento_frontal",
+        "folders": 2
+      },
+      {
+        "id": "agachamento_hack",
+        "folders": 1
+      },
+      {
+        "id": "agachamento_livre",
+        "folders": 4
+      },
+      {
+        "id": "agachamento_sumo",
+        "folders": 1
+      },
+      {
+        "id": "avanco",
+        "folders": 2
+      },
+      {
+        "id": "back_extension_bench",
+        "folders": 1
+      },
+      {
+        "id": "back_extension_seated",
+        "folders": 1
+      },
+      {
+        "id": "band_pull_apart",
+        "folders": 1
+      },
+      {
+        "id": "barra_assistida",
+        "folders": 1
+      },
+      {
+        "id": "barra_fixa",
+        "folders": 1
+      },
+      {
+        "id": "barra_fixa_assistida",
+        "folders": 1
+      },
+      {
+        "id": "barra_fixa_pesada",
+        "folders": 2
+      },
+      {
+        "id": "battle_ropes",
+        "folders": 1
+      },
+      {
+        "id": "bent_press",
+        "folders": 1
+      },
+      {
+        "id": "board_press",
+        "folders": 8
+      },
+      {
+        "id": "box_squat",
+        "folders": 2
+      },
+      {
+        "id": "bradford_press",
+        "folders": 1
+      },
+      {
+        "id": "calf_raise_band",
+        "folders": 1
+      },
+      {
+        "id": "chest_press_resistance_band",
+        "folders": 1
+      },
+      {
+        "id": "chin_up",
+        "folders": 1
+      },
+      {
+        "id": "clean",
+        "folders": 1
+      },
+      {
+        "id": "clean_and_jerk",
+        "folders": 1
+      },
+      {
+        "id": "clean_and_press",
+        "folders": 1
+      },
+      {
+        "id": "clean_deadlift",
+        "folders": 1
+      },
+      {
+        "id": "clean_pull",
+        "folders": 1
+      },
+      {
+        "id": "clean_shrug",
+        "folders": 1
+      },
+      {
+        "id": "coice_polia",
+        "folders": 1
+      },
+      {
+        "id": "crossover_polia",
+        "folders": 1
+      },
+      {
+        "id": "crucifixo_inclinado",
+        "folders": 1
+      },
+      {
+        "id": "crucifixo_inverso",
+        "folders": 1
+      },
+      {
+        "id": "crucifixo_inverso_maquina",
+        "folders": 1
+      },
+      {
+        "id": "crucifixo_reto",
+        "folders": 2
+      },
+      {
+        "id": "cuban_press",
+        "folders": 1
+      },
+      {
+        "id": "dead_bug",
+        "folders": 1
+      },
+      {
+        "id": "deadlift_cable",
+        "folders": 1
+      },
+      {
+        "id": "deadlift_dumbbell",
+        "folders": 1
+      },
+      {
+        "id": "deadlift_resistance_band",
+        "folders": 1
+      },
+      {
+        "id": "deadlift_sumo",
+        "folders": 1
+      },
+      {
+        "id": "decline_dumbbell_press",
+        "folders": 1
+      },
+      {
+        "id": "decline_fly",
+        "folders": 1
+      },
+      {
+        "id": "decline_sit_up",
+        "folders": 6
+      },
+      {
+        "id": "deficit_deadlift",
+        "folders": 1
+      },
+      {
+        "id": "desenvolvimento",
+        "folders": 1
+      },
+      {
+        "id": "desenvolvimento_arnold",
+        "folders": 1
+      },
+      {
+        "id": "desenvolvimento_halteres",
+        "folders": 1
+      },
+      {
+        "id": "desenvolvimento_militar",
+        "folders": 2
+      },
+      {
+        "id": "desenvolvimento_sentado",
+        "folders": 1
+      },
+      {
+        "id": "desenvolvimento_smith",
+        "folders": 1
+      },
+      {
+        "id": "donkey_calf_raise",
+        "folders": 2
+      },
+      {
+        "id": "drag_curl",
+        "folders": 1
+      },
+      {
+        "id": "dumbbell_floor_fly",
+        "folders": 2
+      },
+      {
+        "id": "elevacao_frontal",
+        "folders": 2
+      },
+      {
+        "id": "elevacao_frontal_halteres",
+        "folders": 1
+      },
+      {
+        "id": "elevacao_lateral",
+        "folders": 1
+      },
+      {
+        "id": "elevacao_lateral_sentada",
+        "folders": 1
+      },
+      {
+        "id": "elevacao_pelvica",
+        "folders": 3
+      },
+      {
+        "id": "elevacao_pelvica_unilateral",
+        "folders": 1
+      },
+      {
+        "id": "elevacao_posterior_sentado",
+        "folders": 2
+      },
+      {
+        "id": "encolhimento_atras",
+        "folders": 2
+      },
+      {
+        "id": "encolhimento_halteres",
+        "folders": 1
+      },
+      {
+        "id": "encolhimento_ombros",
+        "folders": 1
+      },
+      {
+        "id": "encolhimento_polia",
+        "folders": 1
+      },
+      {
+        "id": "extensao_punho",
+        "folders": 3
+      },
+      {
+        "id": "extensora",
+        "folders": 1
+      },
+      {
+        "id": "extensora_unilateral",
+        "folders": 1
+      },
+      {
+        "id": "face_pull",
+        "folders": 2
+      },
+      {
+        "id": "farmers_walk",
+        "folders": 1
+      },
+      {
+        "id": "finger_curl",
+        "folders": 2
+      },
+      {
+        "id": "flexao_aberta",
+        "folders": 1
+      },
+      {
+        "id": "flexao_braco",
+        "folders": 1
+      },
+      {
+        "id": "flexao_declinada",
+        "folders": 1
+      },
+      {
+        "id": "flexao_fechada_triceps",
+        "folders": 1
+      },
+      {
+        "id": "flexao_inclinada",
+        "folders": 1
+      },
+      {
+        "id": "flexao_pliometrica",
+        "folders": 1
+      },
+      {
+        "id": "flexao_punho",
+        "folders": 3
+      },
+      {
+        "id": "flexao_suspensa",
+        "folders": 1
+      },
+      {
+        "id": "flexao_unilateral",
+        "folders": 2
+      },
+      {
+        "id": "flexora_deitada",
+        "folders": 1
+      },
+      {
+        "id": "flexora_em_pe",
+        "folders": 1
+      },
+      {
+        "id": "flexora_sentada",
+        "folders": 1
+      },
+      {
+        "id": "floor_press",
+        "folders": 8
+      },
+      {
+        "id": "flutter_kicks",
+        "folders": 1
+      },
+      {
+        "id": "glute_ham_raise",
+        "folders": 3
+      },
+      {
+        "id": "glute_kickback",
+        "folders": 1
+      },
+      {
+        "id": "goblet_squat",
+        "folders": 1
+      },
+      {
+        "id": "good_morning",
+        "folders": 6
+      },
+      {
+        "id": "good_morning_banded",
+        "folders": 6
+      },
+      {
+        "id": "good_morning_seated",
+        "folders": 1
+      },
+      {
+        "id": "hang_clean",
+        "folders": 1
+      },
+      {
+        "id": "hang_snatch",
+        "folders": 1
+      },
+      {
+        "id": "hanging_knee_raise",
+        "folders": 1
+      },
+      {
+        "id": "hanging_leg_raise",
+        "folders": 1
+      },
+      {
+        "id": "hanging_pike",
+        "folders": 1
+      },
+      {
+        "id": "high_cable_curl",
+        "folders": 1
+      },
+      {
+        "id": "hip_thrust",
+        "folders": 3
+      },
+      {
+        "id": "hiperextensao_lombar",
+        "folders": 1
+      },
+      {
+        "id": "inchworm",
+        "folders": 1
+      },
+      {
+        "id": "incline_cable_fly",
+        "folders": 1
+      },
+      {
+        "id": "incline_chest_press",
+        "folders": 2
+      },
+      {
+        "id": "incline_dumbbell_curl",
+        "folders": 3
+      },
+      {
+        "id": "incline_dumbbell_row",
+        "folders": 1
+      },
+      {
+        "id": "inverted_row",
+        "folders": 2
+      },
+      {
+        "id": "jefferson_squat",
+        "folders": 1
+      },
+      {
+        "id": "jm_press",
+        "folders": 1
+      },
+      {
+        "id": "jump_squat",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_arnold_press",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_clean",
+        "folders": 5
+      },
+      {
+        "id": "kettlebell_clean_jerk",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_figure_8",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_floor_press",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_front_squat",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_goblet_squat",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_jerk",
+        "folders": 4
+      },
+      {
+        "id": "kettlebell_military_press",
+        "folders": 2
+      },
+      {
+        "id": "kettlebell_overhead_squat",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_pistol_squat",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_press",
+        "folders": 4
+      },
+      {
+        "id": "kettlebell_push_press",
+        "folders": 2
+      },
+      {
+        "id": "kettlebell_row",
+        "folders": 3
+      },
+      {
+        "id": "kettlebell_single_leg_deadlift",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_snatch",
+        "folders": 3
+      },
+      {
+        "id": "kettlebell_sumo_high_pull",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_swing",
+        "folders": 2
+      },
+      {
+        "id": "kettlebell_thruster",
+        "folders": 1
+      },
+      {
+        "id": "kettlebell_turkish_getup",
+        "folders": 2
+      },
+      {
+        "id": "kettlebell_windmill",
+        "folders": 3
+      },
+      {
+        "id": "kickback_polia",
+        "folders": 1
+      },
+      {
+        "id": "knee_raise",
+        "folders": 1
+      },
+      {
+        "id": "landmine_180",
+        "folders": 1
+      },
+      {
+        "id": "leg_press",
+        "folders": 3
+      },
+      {
+        "id": "levantamento_terra",
+        "folders": 1
+      },
+      {
+        "id": "lunge_barbell",
+        "folders": 2
+      },
+      {
+        "id": "lying_knee_tucks_cable",
+        "folders": 1
+      },
+      {
+        "id": "machine_row_seated",
+        "folders": 1
+      },
+      {
+        "id": "mergulho_banco",
+        "folders": 1
+      },
+      {
+        "id": "mergulho_maquina",
+        "folders": 1
+      },
+      {
+        "id": "mergulho_paralelas",
+        "folders": 1
+      },
+      {
+        "id": "mergulho_triceps",
+        "folders": 2
+      },
+      {
+        "id": "mountain_climbers_banded",
+        "folders": 2
+      },
+      {
+        "id": "muscle_up",
+        "folders": 1
+      },
+      {
+        "id": "oblique_leg_raise",
+        "folders": 1
+      },
+      {
+        "id": "one_arm_overhead_triceps_extension",
+        "folders": 1
+      },
+      {
+        "id": "overhead_squat",
+        "folders": 1
+      },
+      {
+        "id": "overhead_triceps_extension_dumbbell_seated",
+        "folders": 1
+      },
+      {
+        "id": "pallof_press",
+        "folders": 1
+      },
+      {
+        "id": "panturrilha_em_pe",
+        "folders": 1
+      },
+      {
+        "id": "panturrilha_halteres",
+        "folders": 1
+      },
+      {
+        "id": "panturrilha_leg_press",
+        "folders": 2
+      },
+      {
+        "id": "panturrilha_rocking",
+        "folders": 1
+      },
+      {
+        "id": "panturrilha_sentado",
+        "folders": 1
+      },
+      {
+        "id": "panturrilha_smith",
+        "folders": 1
+      },
+      {
+        "id": "pistol_squat",
+        "folders": 1
+      },
+      {
+        "id": "plate_twist",
+        "folders": 1
+      },
+      {
+        "id": "plie_squat",
+        "folders": 1
+      },
+      {
+        "id": "power_clean",
+        "folders": 1
+      },
+      {
+        "id": "power_jerk",
+        "folders": 1
+      },
+      {
+        "id": "power_snatch",
+        "folders": 1
+      },
+      {
+        "id": "prancha_abdominal",
+        "folders": 1
+      },
+      {
+        "id": "preacher_curl_incline_bench",
+        "folders": 1
+      },
+      {
+        "id": "prowler_push",
+        "folders": 1
+      },
+      {
+        "id": "pull_through",
+        "folders": 1
+      },
+      {
+        "id": "pull_up_neutral_grip",
+        "folders": 1
+      },
+      {
+        "id": "pull_up_wide_grip",
+        "folders": 2
+      },
+      {
+        "id": "pulldown_polia",
+        "folders": 1
+      },
+      {
+        "id": "pullover_haltere",
+        "folders": 1
+      },
+      {
+        "id": "push_press",
+        "folders": 1
+      },
+      {
+        "id": "push_up_exercise_ball",
+        "folders": 1
+      },
+      {
+        "id": "puxada_alta",
+        "folders": 1
+      },
+      {
+        "id": "puxada_fechada",
+        "folders": 2
+      },
+      {
+        "id": "puxada_frente",
+        "folders": 1
+      },
+      {
+        "id": "puxada_supinada",
+        "folders": 1
+      },
+      {
+        "id": "puxada_triangulo",
+        "folders": 1
+      },
+      {
+        "id": "puxada_unilateral",
+        "folders": 1
+      },
+      {
+        "id": "rack_pulls",
+        "folders": 1
+      },
+      {
+        "id": "remada_alta",
+        "folders": 1
+      },
+      {
+        "id": "remada_alta_halteres",
+        "folders": 1
+      },
+      {
+        "id": "remada_baixa",
+        "folders": 1
+      },
+      {
+        "id": "remada_cavalinho",
+        "folders": 1
+      },
+      {
+        "id": "remada_curvada",
+        "folders": 1
+      },
+      {
+        "id": "remada_curvada_halteres",
+        "folders": 1
+      },
+      {
+        "id": "remada_curvada_supinada",
+        "folders": 1
+      },
+      {
+        "id": "remada_landmine",
+        "folders": 2
+      },
+      {
+        "id": "remada_landmine_unilateral",
+        "folders": 1
+      },
+      {
+        "id": "remada_unilateral",
+        "folders": 1
+      },
+      {
+        "id": "renegade_row",
+        "folders": 1
+      },
+      {
+        "id": "reverse_fly_band",
+        "folders": 1
+      },
+      {
+        "id": "reverse_hyperextension",
+        "folders": 1
+      },
+      {
+        "id": "reverse_wrist_curl_standing",
+        "folders": 3
+      },
+      {
+        "id": "romanian_deadlift_dumbbell",
+        "folders": 2
+      },
+      {
+        "id": "rosca_alternada",
+        "folders": 1
+      },
+      {
+        "id": "rosca_concentrada",
+        "folders": 1
+      },
+      {
+        "id": "rosca_concentrada_em_pe",
+        "folders": 1
+      },
+      {
+        "id": "rosca_direta",
+        "folders": 4
+      },
+      {
+        "id": "rosca_direta_halteres",
+        "folders": 1
+      },
+      {
+        "id": "rosca_inversa",
+        "folders": 2
+      },
+      {
+        "id": "rosca_inversa_polia",
+        "folders": 1
+      },
+      {
+        "id": "rosca_maquina",
+        "folders": 1
+      },
+      {
+        "id": "rosca_martelo",
+        "folders": 1
+      },
+      {
+        "id": "rosca_martelo_alternada",
+        "folders": 2
+      },
+      {
+        "id": "rosca_martelo_inclinada",
+        "folders": 2
+      },
+      {
+        "id": "rosca_pegada_fechada",
+        "folders": 4
+      },
+      {
+        "id": "rosca_pegada_larga",
+        "folders": 1
+      },
+      {
+        "id": "rosca_polia",
+        "folders": 2
+      },
+      {
+        "id": "rosca_scott",
+        "folders": 1
+      },
+      {
+        "id": "rosca_scott_halteres",
+        "folders": 2
+      },
+      {
+        "id": "rosca_scott_polia",
+        "folders": 1
+      },
+      {
+        "id": "rosca_unilateral_polia",
+        "folders": 1
+      },
+      {
+        "id": "rotacao_externa",
+        "folders": 1
+      },
+      {
+        "id": "rotacao_externa_polia",
+        "folders": 1
+      },
+      {
+        "id": "rotary_torso_machine",
+        "folders": 1
+      },
+      {
+        "id": "row_resistance_band",
+        "folders": 1
+      },
+      {
+        "id": "scaption",
+        "folders": 1
+      },
+      {
+        "id": "scapular_pull_up",
+        "folders": 1
+      },
+      {
+        "id": "scissor_kicks",
+        "folders": 2
+      },
+      {
+        "id": "seated_barbell_calf_raise",
+        "folders": 1
+      },
+      {
+        "id": "seated_dumbbell_calf_raise",
+        "folders": 1
+      },
+      {
+        "id": "shotgun_row",
+        "folders": 1
+      },
+      {
+        "id": "shoulder_press_cable_seated",
+        "folders": 2
+      },
+      {
+        "id": "side_bends",
+        "folders": 1
+      },
+      {
+        "id": "side_lunge",
+        "folders": 1
+      },
+      {
+        "id": "single_leg_squat",
+        "folders": 1
+      },
+      {
+        "id": "sit_up",
+        "folders": 6
+      },
+      {
+        "id": "skull_crusher_dumbbell",
+        "folders": 1
+      },
+      {
+        "id": "sled_push",
+        "folders": 1
+      },
+      {
+        "id": "snatch",
+        "folders": 1
+      },
+      {
+        "id": "snatch_deadlift",
+        "folders": 1
+      },
+      {
+        "id": "snatch_pull",
+        "folders": 1
+      },
+      {
+        "id": "snatch_shrug",
+        "folders": 1
+      },
+      {
+        "id": "spider_curl",
+        "folders": 1
+      },
+      {
+        "id": "split_jerk",
+        "folders": 1
+      },
+      {
+        "id": "split_squat_halteres",
+        "folders": 2
+      },
+      {
+        "id": "standing_abdominal_twist",
+        "folders": 1
+      },
+      {
+        "id": "standing_barbell_calf_raise",
+        "folders": 1
+      },
+      {
+        "id": "step_up",
+        "folders": 3
+      },
+      {
+        "id": "step_up_barbell",
+        "folders": 3
+      },
+      {
+        "id": "step_up_sideways",
+        "folders": 3
+      },
+      {
+        "id": "stiff",
+        "folders": 1
+      },
+      {
+        "id": "stiff_halteres",
+        "folders": 1
+      },
+      {
+        "id": "stomach_vacuum",
+        "folders": 1
+      },
+      {
+        "id": "superman",
+        "folders": 1
+      },
+      {
+        "id": "supino_declinado",
+        "folders": 2
+      },
+      {
+        "id": "supino_declinado_leverage",
+        "folders": 1
+      },
+      {
+        "id": "supino_fechado",
+        "folders": 2
+      },
+      {
+        "id": "supino_fechado_halteres",
+        "folders": 2
+      },
+      {
+        "id": "supino_inclinado",
+        "folders": 1
+      },
+      {
+        "id": "supino_inclinado_halteres",
+        "folders": 1
+      },
+      {
+        "id": "supino_maquina",
+        "folders": 3
+      },
+      {
+        "id": "supino_pegada_larga",
+        "folders": 8
+      },
+      {
+        "id": "supino_reto",
+        "folders": 8
+      },
+      {
+        "id": "supino_reto_halteres",
+        "folders": 1
+      },
+      {
+        "id": "suspended_row",
+        "folders": 1
+      },
+      {
+        "id": "tate_press",
+        "folders": 1
+      },
+      {
+        "id": "tire_flip",
+        "folders": 1
+      },
+      {
+        "id": "toe_touch",
+        "folders": 1
+      },
+      {
+        "id": "trap_bar_deadlift",
+        "folders": 1
+      },
+      {
+        "id": "triceps_barra",
+        "folders": 2
+      },
+      {
+        "id": "triceps_coice",
+        "folders": 1
+      },
+      {
+        "id": "triceps_corda",
+        "folders": 1
+      },
+      {
+        "id": "triceps_corda_overhead",
+        "folders": 2
+      },
+      {
+        "id": "triceps_extension_dumbbell",
+        "folders": 1
+      },
+      {
+        "id": "triceps_frances",
+        "folders": 1
+      },
+      {
+        "id": "triceps_frances_halteres",
+        "folders": 1
+      },
+      {
+        "id": "triceps_kickback_cable",
+        "folders": 1
+      },
+      {
+        "id": "triceps_kickback_resistance_band",
+        "folders": 1
+      },
+      {
+        "id": "triceps_maquina",
+        "folders": 2
+      },
+      {
+        "id": "triceps_overhead_barra",
+        "folders": 1
+      },
+      {
+        "id": "triceps_supinado_polia",
+        "folders": 1
+      },
+      {
+        "id": "triceps_testa",
+        "folders": 1
+      },
+      {
+        "id": "triceps_unilateral_polia",
+        "folders": 1
+      },
+      {
+        "id": "triceps_v_bar",
+        "folders": 1
+      },
+      {
+        "id": "upright_row_resistance_band",
+        "folders": 1
+      },
+      {
+        "id": "voador_peitoral",
+        "folders": 1
+      },
+      {
+        "id": "windshield_wipers",
+        "folders": 1
+      },
+      {
+        "id": "wood_chop",
+        "folders": 1
+      },
+      {
+        "id": "wrist_curl_cable",
+        "folders": 1
+      },
+      {
+        "id": "wrist_curl_dumbbell",
+        "folders": 1
+      },
+      {
+        "id": "wrist_curl_hammer_grip",
+        "folders": 3
+      },
+      {
+        "id": "wrist_extension_band",
+        "folders": 3
+      },
+      {
+        "id": "yoke_walk",
+        "folders": 1
+      },
+      {
+        "id": "zercher_squat",
+        "folders": 1
+      },
+      {
+        "id": "zottman_curl",
+        "folders": 1
+      }
+    ],
+    "withBothImages": [
+      {
+        "id": "abdominal_bicicleta",
+        "folder": "Bicycling",
+        "folderKey": "bicycling"
+      },
+      {
+        "id": "abdominal_bola",
+        "folder": "Crunch_-_Legs_On_Exercise_Ball",
+        "folderKey": "crunchlegsonexerciseball"
+      },
+      {
+        "id": "abdominal_corda",
+        "folder": "Cable_Crunch",
+        "folderKey": "cablecrunch"
+      },
+      {
+        "id": "abdominal_infra",
+        "folder": "Reverse_Crunch",
+        "folderKey": "reversecrunch"
+      },
+      {
+        "id": "abdominal_maquina",
+        "folder": "Ab_Crunch_Machine",
+        "folderKey": "abcrunchmachine"
+      },
+      {
+        "id": "abdominal_obliquo",
+        "folder": "Oblique_Crunches",
+        "folderKey": "obliquecrunches"
+      },
+      {
+        "id": "abdominal_rodinha",
+        "folder": "Ab_Roller",
+        "folderKey": "abroller"
+      },
+      {
+        "id": "abdominal_supra",
+        "folder": "Crunches",
+        "folderKey": "crunches"
+      },
+      {
+        "id": "abdominal_twist",
+        "folder": "Russian_Twist",
+        "folderKey": "russiantwist"
+      },
+      {
+        "id": "abducao_quadril",
+        "folder": "Thigh_Abductor",
+        "folderKey": "thighabductor"
+      },
+      {
+        "id": "abdutora",
+        "folder": "Thigh_Abductor",
+        "folderKey": "thighabductor"
+      },
+      {
+        "id": "aducao_quadril",
+        "folder": "Thigh_Adductor",
+        "folderKey": "thighadductor"
+      },
+      {
+        "id": "adutora",
+        "folder": "Adductor",
+        "folderKey": "adductor"
+      },
+      {
+        "id": "afundo",
+        "folder": "Dumbbell_Lunges",
+        "folderKey": "dumbbelllunges"
+      },
+      {
+        "id": "afundo_caminhada",
+        "folder": "Bodyweight_Walking_Lunge",
+        "folderKey": "bodyweightwalkinglunge"
+      },
+      {
+        "id": "afundo_cruzado",
+        "folder": "Crossover_Reverse_Lunge",
+        "folderKey": "crossoverreverselunge"
+      },
+      {
+        "id": "afundo_elevado",
+        "folder": "Elevated_Back_Lunge",
+        "folderKey": "elevatedbacklunge"
+      },
+      {
+        "id": "afundo_reverso_halteres",
+        "folder": "Dumbbell_Rear_Lunge",
+        "folderKey": "dumbbellrearlunge"
+      },
+      {
+        "id": "agachamento_bulgaro",
+        "folder": "Split_Squats",
+        "folderKey": "splitsquats"
+      },
+      {
+        "id": "agachamento_frontal",
+        "folder": "Front_Barbell_Squat",
+        "folderKey": "frontbarbellsquat"
+      },
+      {
+        "id": "agachamento_hack",
+        "folder": "Hack_Squat",
+        "folderKey": "hacksquat"
+      },
+      {
+        "id": "agachamento_livre",
+        "folder": "Barbell_Squat",
+        "folderKey": "barbellsquat"
+      },
+      {
+        "id": "agachamento_sumo",
+        "folder": "Plie_Dumbbell_Squat",
+        "folderKey": "pliedumbbellsquat"
+      },
+      {
+        "id": "avanco",
+        "folder": "Barbell_Walking_Lunge",
+        "folderKey": "barbellwalkinglunge"
+      },
+      {
+        "id": "back_extension_bench",
+        "folder": "Hyperextensions_Back_Extensions",
+        "folderKey": "hyperextensionsbackextensions"
+      },
+      {
+        "id": "back_extension_seated",
+        "folder": "Hyperextensions_Back_Extensions",
+        "folderKey": "hyperextensionsbackextensions"
+      },
+      {
+        "id": "band_pull_apart",
+        "folder": "Band_Pull_Apart",
+        "folderKey": "bandpullapart"
+      },
+      {
+        "id": "barra_assistida",
+        "folder": "Band_Assisted_Pull-Up",
+        "folderKey": "bandassistedpullup"
+      },
+      {
+        "id": "barra_fixa",
+        "folder": "Pullups",
+        "folderKey": "pullups"
+      },
+      {
+        "id": "barra_fixa_assistida",
+        "folder": "Band_Assisted_Pull-Up",
+        "folderKey": "bandassistedpullup"
+      },
+      {
+        "id": "barra_fixa_pesada",
+        "folder": "Weighted_Pull_Ups",
+        "folderKey": "weightedpullups"
+      },
+      {
+        "id": "battle_ropes",
+        "folder": "Battling_Ropes",
+        "folderKey": "battlingropes"
+      },
+      {
+        "id": "bent_press",
+        "folder": "Bent_Press",
+        "folderKey": "bentpress"
+      },
+      {
+        "id": "board_press",
+        "folder": "Barbell_Bench_Press_-_Medium_Grip",
+        "folderKey": "barbellbenchpressmediumgrip"
+      },
+      {
+        "id": "box_squat",
+        "folder": "Box_Squat",
+        "folderKey": "boxsquat"
+      },
+      {
+        "id": "bradford_press",
+        "folder": "Bradford_Rocky_Presses",
+        "folderKey": "bradfordrockypresses"
+      },
+      {
+        "id": "calf_raise_band",
+        "folder": "Calf_Raises_-_With_Bands",
+        "folderKey": "calfraiseswithbands"
+      },
+      {
+        "id": "chest_press_resistance_band",
+        "folder": "Bench_Press_-_With_Bands",
+        "folderKey": "benchpresswithbands"
+      },
+      {
+        "id": "chin_up",
+        "folder": "Chin-Up",
+        "folderKey": "chinup"
+      },
+      {
+        "id": "clean",
+        "folder": "Clean",
+        "folderKey": "clean"
+      },
+      {
+        "id": "clean_and_jerk",
+        "folder": "Clean_and_Jerk",
+        "folderKey": "cleanandjerk"
+      },
+      {
+        "id": "clean_and_press",
+        "folder": "Clean_and_Press",
+        "folderKey": "cleanandpress"
+      },
+      {
+        "id": "clean_deadlift",
+        "folder": "Clean_Deadlift",
+        "folderKey": "cleandeadlift"
+      },
+      {
+        "id": "clean_pull",
+        "folder": "Clean_Pull",
+        "folderKey": "cleanpull"
+      },
+      {
+        "id": "clean_shrug",
+        "folder": "Clean_Shrug",
+        "folderKey": "cleanshrug"
+      },
+      {
+        "id": "coice_polia",
+        "folder": "One-Legged_Cable_Kickback",
+        "folderKey": "oneleggedcablekickback"
+      },
+      {
+        "id": "crossover_polia",
+        "folder": "Cable_Crossover",
+        "folderKey": "cablecrossover"
+      },
+      {
+        "id": "crucifixo_inclinado",
+        "folder": "Incline_Dumbbell_Flyes",
+        "folderKey": "inclinedumbbellflyes"
+      },
+      {
+        "id": "crucifixo_inverso",
+        "folder": "Reverse_Flyes",
+        "folderKey": "reverseflyes"
+      },
+      {
+        "id": "crucifixo_inverso_maquina",
+        "folder": "Reverse_Machine_Flyes",
+        "folderKey": "reversemachineflyes"
+      },
+      {
+        "id": "crucifixo_reto",
+        "folder": "Crucifix",
+        "folderKey": "crucifix"
+      },
+      {
+        "id": "cuban_press",
+        "folder": "Cuban_Press",
+        "folderKey": "cubanpress"
+      },
+      {
+        "id": "dead_bug",
+        "folder": "Dead_Bug",
+        "folderKey": "deadbug"
+      },
+      {
+        "id": "deadlift_cable",
+        "folder": "Cable_Deadlifts",
+        "folderKey": "cabledeadlifts"
+      },
+      {
+        "id": "deadlift_dumbbell",
+        "folder": "Stiff-Legged_Dumbbell_Deadlift",
+        "folderKey": "stiffleggeddumbbelldeadlift"
+      },
+      {
+        "id": "deadlift_resistance_band",
+        "folder": "Deadlift_with_Bands",
+        "folderKey": "deadliftwithbands"
+      },
+      {
+        "id": "deadlift_sumo",
+        "folder": "Sumo_Deadlift",
+        "folderKey": "sumodeadlift"
+      },
+      {
+        "id": "decline_dumbbell_press",
+        "folder": "Decline_Dumbbell_Bench_Press",
+        "folderKey": "declinedumbbellbenchpress"
+      },
+      {
+        "id": "decline_fly",
+        "folder": "Decline_Dumbbell_Flyes",
+        "folderKey": "declinedumbbellflyes"
+      },
+      {
+        "id": "decline_sit_up",
+        "folder": "3_4_Sit-Up",
+        "folderKey": "34situp"
+      },
+      {
+        "id": "deficit_deadlift",
+        "folder": "Deficit_Deadlift",
+        "folderKey": "deficitdeadlift"
+      },
+      {
+        "id": "desenvolvimento",
+        "folder": "Barbell_Shoulder_Press",
+        "folderKey": "barbellshoulderpress"
+      },
+      {
+        "id": "desenvolvimento_arnold",
+        "folder": "Arnold_Dumbbell_Press",
+        "folderKey": "arnolddumbbellpress"
+      },
+      {
+        "id": "desenvolvimento_halteres",
+        "folder": "Dumbbell_Shoulder_Press",
+        "folderKey": "dumbbellshoulderpress"
+      },
+      {
+        "id": "desenvolvimento_militar",
+        "folder": "Standing_Military_Press",
+        "folderKey": "standingmilitarypress"
+      },
+      {
+        "id": "desenvolvimento_sentado",
+        "folder": "Seated_Dumbbell_Press",
+        "folderKey": "seateddumbbellpress"
+      },
+      {
+        "id": "desenvolvimento_smith",
+        "folder": "Smith_Machine_Overhead_Shoulder_Press",
+        "folderKey": "smithmachineoverheadshoulderpress"
+      },
+      {
+        "id": "donkey_calf_raise",
+        "folder": "Donkey_Calf_Raises",
+        "folderKey": "donkeycalfraises"
+      },
+      {
+        "id": "drag_curl",
+        "folder": "Drag_Curl",
+        "folderKey": "dragcurl"
+      },
+      {
+        "id": "dumbbell_floor_fly",
+        "folder": "Crucifix",
+        "folderKey": "crucifix"
+      },
+      {
+        "id": "elevacao_frontal",
+        "folder": "Front_Plate_Raise",
+        "folderKey": "frontplateraise"
+      },
+      {
+        "id": "elevacao_frontal_halteres",
+        "folder": "Front_Dumbbell_Raise",
+        "folderKey": "frontdumbbellraise"
+      },
+      {
+        "id": "elevacao_lateral",
+        "folder": "Side_Lateral_Raise",
+        "folderKey": "sidelateralraise"
+      },
+      {
+        "id": "elevacao_lateral_sentada",
+        "folder": "Seated_Side_Lateral_Raise",
+        "folderKey": "seatedsidelateralraise"
+      },
+      {
+        "id": "elevacao_pelvica",
+        "folder": "Barbell_Hip_Thrust",
+        "folderKey": "barbellhipthrust"
+      },
+      {
+        "id": "elevacao_pelvica_unilateral",
+        "folder": "Single_Leg_Glute_Bridge",
+        "folderKey": "singlelegglutebridge"
+      },
+      {
+        "id": "elevacao_posterior_sentado",
+        "folder": "Seated_Bent-Over_Rear_Delt_Raise",
+        "folderKey": "seatedbentoverreardeltraise"
+      },
+      {
+        "id": "encolhimento_atras",
+        "folder": "Barbell_Shrug_Behind_The_Back",
+        "folderKey": "barbellshrugbehindtheback"
+      },
+      {
+        "id": "encolhimento_halteres",
+        "folder": "Dumbbell_Shrug",
+        "folderKey": "dumbbellshrug"
+      },
+      {
+        "id": "encolhimento_ombros",
+        "folder": "Barbell_Shrug",
+        "folderKey": "barbellshrug"
+      },
+      {
+        "id": "encolhimento_polia",
+        "folder": "Cable_Shrugs",
+        "folderKey": "cableshrugs"
+      },
+      {
+        "id": "extensao_punho",
+        "folder": "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+        "folderKey": "palmsdowndumbbellwristcurloverabench"
+      },
+      {
+        "id": "extensora",
+        "folder": "Leg_Extensions",
+        "folderKey": "legextensions"
+      },
+      {
+        "id": "extensora_unilateral",
+        "folder": "Single-Leg_Leg_Extension",
+        "folderKey": "singleleglegextension"
+      },
+      {
+        "id": "face_pull",
+        "folder": "Face_Pull",
+        "folderKey": "facepull"
+      },
+      {
+        "id": "farmers_walk",
+        "folder": "Farmers_Walk",
+        "folderKey": "farmerswalk"
+      },
+      {
+        "id": "finger_curl",
+        "folder": "Finger_Curls",
+        "folderKey": "fingercurls"
+      },
+      {
+        "id": "flexao_aberta",
+        "folder": "Push-Up_Wide",
+        "folderKey": "pushupwide"
+      },
+      {
+        "id": "flexao_braco",
+        "folder": "Pushups",
+        "folderKey": "pushups"
+      },
+      {
+        "id": "flexao_declinada",
+        "folder": "Decline_Push-Up",
+        "folderKey": "declinepushup"
+      },
+      {
+        "id": "flexao_fechada_triceps",
+        "folder": "Pushups",
+        "folderKey": "pushups"
+      },
+      {
+        "id": "flexao_inclinada",
+        "folder": "Incline_Push-Up",
+        "folderKey": "inclinepushup"
+      },
+      {
+        "id": "flexao_pliometrica",
+        "folder": "Plyo_Push-up",
+        "folderKey": "plyopushup"
+      },
+      {
+        "id": "flexao_punho",
+        "folder": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+        "folderKey": "palmsupbarbellwristcurloverabench"
+      },
+      {
+        "id": "flexao_suspensa",
+        "folder": "Suspended_Push-Up",
+        "folderKey": "suspendedpushup"
+      },
+      {
+        "id": "flexao_unilateral",
+        "folder": "Single-Arm_Push-Up",
+        "folderKey": "singlearmpushup"
+      },
+      {
+        "id": "flexora_deitada",
+        "folder": "Lying_Leg_Curls",
+        "folderKey": "lyinglegcurls"
+      },
+      {
+        "id": "flexora_em_pe",
+        "folder": "Standing_Leg_Curl",
+        "folderKey": "standinglegcurl"
+      },
+      {
+        "id": "flexora_sentada",
+        "folder": "Seated_Leg_Curl",
+        "folderKey": "seatedlegcurl"
+      },
+      {
+        "id": "floor_press",
+        "folder": "Barbell_Bench_Press_-_Medium_Grip",
+        "folderKey": "barbellbenchpressmediumgrip"
+      },
+      {
+        "id": "flutter_kicks",
+        "folder": "Flutter_Kicks",
+        "folderKey": "flutterkicks"
+      },
+      {
+        "id": "glute_ham_raise",
+        "folder": "Glute_Ham_Raise",
+        "folderKey": "glutehamraise"
+      },
+      {
+        "id": "glute_kickback",
+        "folder": "Glute_Kickback",
+        "folderKey": "glutekickback"
+      },
+      {
+        "id": "goblet_squat",
+        "folder": "Goblet_Squat",
+        "folderKey": "gobletsquat"
+      },
+      {
+        "id": "good_morning",
+        "folder": "Band_Good_Morning",
+        "folderKey": "bandgoodmorning"
+      },
+      {
+        "id": "good_morning_banded",
+        "folder": "Band_Good_Morning",
+        "folderKey": "bandgoodmorning"
+      },
+      {
+        "id": "good_morning_seated",
+        "folder": "Seated_Good_Mornings",
+        "folderKey": "seatedgoodmornings"
+      },
+      {
+        "id": "hang_clean",
+        "folder": "Hang_Clean",
+        "folderKey": "hangclean"
+      },
+      {
+        "id": "hang_snatch",
+        "folder": "Hang_Snatch",
+        "folderKey": "hangsnatch"
+      },
+      {
+        "id": "hanging_knee_raise",
+        "folder": "Knee_Hip_Raise_On_Parallel_Bars",
+        "folderKey": "kneehipraiseonparallelbars"
+      },
+      {
+        "id": "hanging_leg_raise",
+        "folder": "Hanging_Leg_Raise",
+        "folderKey": "hanginglegraise"
+      },
+      {
+        "id": "hanging_pike",
+        "folder": "Hanging_Pike",
+        "folderKey": "hangingpike"
+      },
+      {
+        "id": "high_cable_curl",
+        "folder": "High_Cable_Curls",
+        "folderKey": "highcablecurls"
+      },
+      {
+        "id": "hip_thrust",
+        "folder": "Barbell_Hip_Thrust",
+        "folderKey": "barbellhipthrust"
+      },
+      {
+        "id": "hiperextensao_lombar",
+        "folder": "Hyperextensions_Back_Extensions",
+        "folderKey": "hyperextensionsbackextensions"
+      },
+      {
+        "id": "inchworm",
+        "folder": "Inchworm",
+        "folderKey": "inchworm"
+      },
+      {
+        "id": "incline_cable_fly",
+        "folder": "Incline_Cable_Flye",
+        "folderKey": "inclinecableflye"
+      },
+      {
+        "id": "incline_chest_press",
+        "folder": "Leverage_Incline_Chest_Press",
+        "folderKey": "leverageinclinechestpress"
+      },
+      {
+        "id": "incline_dumbbell_curl",
+        "folder": "Alternate_Incline_Dumbbell_Curl",
+        "folderKey": "alternateinclinedumbbellcurl"
+      },
+      {
+        "id": "incline_dumbbell_row",
+        "folder": "Dumbbell_Incline_Row",
+        "folderKey": "dumbbellinclinerow"
+      },
+      {
+        "id": "inverted_row",
+        "folder": "Inverted_Row",
+        "folderKey": "invertedrow"
+      },
+      {
+        "id": "jefferson_squat",
+        "folder": "Jefferson_Squats",
+        "folderKey": "jeffersonsquats"
+      },
+      {
+        "id": "jm_press",
+        "folder": "JM_Press",
+        "folderKey": "jmpress"
+      },
+      {
+        "id": "jump_squat",
+        "folder": "Freehand_Jump_Squat",
+        "folderKey": "freehandjumpsquat"
+      },
+      {
+        "id": "kettlebell_arnold_press",
+        "folder": "Kettlebell_Arnold_Press",
+        "folderKey": "kettlebellarnoldpress"
+      },
+      {
+        "id": "kettlebell_clean",
+        "folder": "Double_Kettlebell_Alternating_Hang_Clean",
+        "folderKey": "doublekettlebellalternatinghangclean"
+      },
+      {
+        "id": "kettlebell_clean_jerk",
+        "folder": "One-Arm_Kettlebell_Clean_and_Jerk",
+        "folderKey": "onearmkettlebellcleanandjerk"
+      },
+      {
+        "id": "kettlebell_figure_8",
+        "folder": "Kettlebell_Figure_8",
+        "folderKey": "kettlebellfigure8"
+      },
+      {
+        "id": "kettlebell_floor_press",
+        "folder": "One-Arm_Kettlebell_Floor_Press",
+        "folderKey": "onearmkettlebellfloorpress"
+      },
+      {
+        "id": "kettlebell_front_squat",
+        "folder": "Front_Squats_With_Two_Kettlebells",
+        "folderKey": "frontsquatswithtwokettlebells"
+      },
+      {
+        "id": "kettlebell_goblet_squat",
+        "folder": "Goblet_Squat",
+        "folderKey": "gobletsquat"
+      },
+      {
+        "id": "kettlebell_jerk",
+        "folder": "Double_Kettlebell_Jerk",
+        "folderKey": "doublekettlebelljerk"
+      },
+      {
+        "id": "kettlebell_military_press",
+        "folder": "Two-Arm_Kettlebell_Military_Press",
+        "folderKey": "twoarmkettlebellmilitarypress"
+      },
+      {
+        "id": "kettlebell_overhead_squat",
+        "folder": "One-Arm_Overhead_Kettlebell_Squats",
+        "folderKey": "onearmoverheadkettlebellsquats"
+      },
+      {
+        "id": "kettlebell_pistol_squat",
+        "folder": "Kettlebell_Pistol_Squat",
+        "folderKey": "kettlebellpistolsquat"
+      },
+      {
+        "id": "kettlebell_press",
+        "folder": "Alternating_Kettlebell_Press",
+        "folderKey": "alternatingkettlebellpress"
+      },
+      {
+        "id": "kettlebell_push_press",
+        "folder": "Double_Kettlebell_Push_Press",
+        "folderKey": "doublekettlebellpushpress"
+      },
+      {
+        "id": "kettlebell_row",
+        "folder": "Alternating_Kettlebell_Row",
+        "folderKey": "alternatingkettlebellrow"
+      },
+      {
+        "id": "kettlebell_single_leg_deadlift",
+        "folder": "Kettlebell_One-Legged_Deadlift",
+        "folderKey": "kettlebelloneleggeddeadlift"
+      },
+      {
+        "id": "kettlebell_snatch",
+        "folder": "Double_Kettlebell_Snatch",
+        "folderKey": "doublekettlebellsnatch"
+      },
+      {
+        "id": "kettlebell_sumo_high_pull",
+        "folder": "Kettlebell_Sumo_High_Pull",
+        "folderKey": "kettlebellsumohighpull"
+      },
+      {
+        "id": "kettlebell_swing",
+        "folder": "Kettlebell_Pirate_Ships",
+        "folderKey": "kettlebellpirateships"
+      },
+      {
+        "id": "kettlebell_thruster",
+        "folder": "Kettlebell_Thruster",
+        "folderKey": "kettlebellthruster"
+      },
+      {
+        "id": "kettlebell_turkish_getup",
+        "folder": "Kettlebell_Turkish_Get-Up_Lunge_style",
+        "folderKey": "kettlebellturkishgetuplungestyle"
+      },
+      {
+        "id": "kettlebell_windmill",
+        "folder": "Advanced_Kettlebell_Windmill",
+        "folderKey": "advancedkettlebellwindmill"
+      },
+      {
+        "id": "kickback_polia",
+        "folder": "One-Legged_Cable_Kickback",
+        "folderKey": "oneleggedcablekickback"
+      },
+      {
+        "id": "knee_raise",
+        "folder": "Knee_Hip_Raise_On_Parallel_Bars",
+        "folderKey": "kneehipraiseonparallelbars"
+      },
+      {
+        "id": "landmine_180",
+        "folder": "Landmine_180s",
+        "folderKey": "landmine180s"
+      },
+      {
+        "id": "leg_press",
+        "folder": "Leg_Press",
+        "folderKey": "legpress"
+      },
+      {
+        "id": "levantamento_terra",
+        "folder": "Barbell_Deadlift",
+        "folderKey": "barbelldeadlift"
+      },
+      {
+        "id": "lunge_barbell",
+        "folder": "Barbell_Walking_Lunge",
+        "folderKey": "barbellwalkinglunge"
+      },
+      {
+        "id": "lying_knee_tucks_cable",
+        "folder": "Knee_Hip_Raise_On_Parallel_Bars",
+        "folderKey": "kneehipraiseonparallelbars"
+      },
+      {
+        "id": "machine_row_seated",
+        "folder": "Seated_Cable_Rows",
+        "folderKey": "seatedcablerows"
+      },
+      {
+        "id": "mergulho_banco",
+        "folder": "Bench_Dips",
+        "folderKey": "benchdips"
+      },
+      {
+        "id": "mergulho_maquina",
+        "folder": "Dip_Machine",
+        "folderKey": "dipmachine"
+      },
+      {
+        "id": "mergulho_paralelas",
+        "folder": "Dips_-_Chest_Version",
+        "folderKey": "dipschestversion"
+      },
+      {
+        "id": "mergulho_triceps",
+        "folder": "Dips_-_Triceps_Version",
+        "folderKey": "dipstricepsversion"
+      },
+      {
+        "id": "mountain_climbers_banded",
+        "folder": "Mountain_Climbers",
+        "folderKey": "mountainclimbers"
+      },
+      {
+        "id": "muscle_up",
+        "folder": "Muscle_Up",
+        "folderKey": "muscleup"
+      },
+      {
+        "id": "oblique_leg_raise",
+        "folder": "Hanging_Leg_Raise",
+        "folderKey": "hanginglegraise"
+      },
+      {
+        "id": "one_arm_overhead_triceps_extension",
+        "folder": "Standing_One-Arm_Dumbbell_Triceps_Extension",
+        "folderKey": "standingonearmdumbbelltricepsextension"
+      },
+      {
+        "id": "overhead_squat",
+        "folder": "Overhead_Squat",
+        "folderKey": "overheadsquat"
+      },
+      {
+        "id": "overhead_triceps_extension_dumbbell_seated",
+        "folder": "Overhead_Triceps",
+        "folderKey": "overheadtriceps"
+      },
+      {
+        "id": "pallof_press",
+        "folder": "Pallof_Press",
+        "folderKey": "pallofpress"
+      },
+      {
+        "id": "panturrilha_em_pe",
+        "folder": "Standing_Calf_Raises",
+        "folderKey": "standingcalfraises"
+      },
+      {
+        "id": "panturrilha_halteres",
+        "folder": "Standing_Dumbbell_Calf_Raise",
+        "folderKey": "standingdumbbellcalfraise"
+      },
+      {
+        "id": "panturrilha_leg_press",
+        "folder": "Calf_Press_On_The_Leg_Press_Machine",
+        "folderKey": "calfpressonthelegpressmachine"
+      },
+      {
+        "id": "panturrilha_rocking",
+        "folder": "Rocking_Standing_Calf_Raise",
+        "folderKey": "rockingstandingcalfraise"
+      },
+      {
+        "id": "panturrilha_sentado",
+        "folder": "Seated_Calf_Raise",
+        "folderKey": "seatedcalfraise"
+      },
+      {
+        "id": "panturrilha_smith",
+        "folder": "Smith_Machine_Calf_Raise",
+        "folderKey": "smithmachinecalfraise"
+      },
+      {
+        "id": "pistol_squat",
+        "folder": "Kettlebell_Pistol_Squat",
+        "folderKey": "kettlebellpistolsquat"
+      },
+      {
+        "id": "plate_twist",
+        "folder": "Plate_Twist",
+        "folderKey": "platetwist"
+      },
+      {
+        "id": "plie_squat",
+        "folder": "Plie_Dumbbell_Squat",
+        "folderKey": "pliedumbbellsquat"
+      },
+      {
+        "id": "power_clean",
+        "folder": "Power_Clean",
+        "folderKey": "powerclean"
+      },
+      {
+        "id": "power_jerk",
+        "folder": "Power_Jerk",
+        "folderKey": "powerjerk"
+      },
+      {
+        "id": "power_snatch",
+        "folder": "Power_Snatch",
+        "folderKey": "powersnatch"
+      },
+      {
+        "id": "prancha_abdominal",
+        "folder": "Plank",
+        "folderKey": "plank"
+      },
+      {
+        "id": "preacher_curl_incline_bench",
+        "folder": "Preacher_Curl",
+        "folderKey": "preachercurl"
+      },
+      {
+        "id": "prowler_push",
+        "folder": "Prowler_Sprint",
+        "folderKey": "prowlersprint"
+      },
+      {
+        "id": "pull_through",
+        "folder": "Pull_Through",
+        "folderKey": "pullthrough"
+      },
+      {
+        "id": "pull_up_neutral_grip",
+        "folder": "Pullups",
+        "folderKey": "pullups"
+      },
+      {
+        "id": "pull_up_wide_grip",
+        "folder": "Wide-Grip_Rear_Pull-Up",
+        "folderKey": "widegriprearpullup"
+      },
+      {
+        "id": "pulldown_polia",
+        "folder": "Straight-Arm_Pulldown",
+        "folderKey": "straightarmpulldown"
+      },
+      {
+        "id": "pullover_haltere",
+        "folder": "Bent-Arm_Dumbbell_Pullover",
+        "folderKey": "bentarmdumbbellpullover"
+      },
+      {
+        "id": "push_press",
+        "folder": "Push_Press",
+        "folderKey": "pushpress"
+      },
+      {
+        "id": "push_up_exercise_ball",
+        "folder": "Push-Ups_With_Feet_On_An_Exercise_Ball",
+        "folderKey": "pushupswithfeetonanexerciseball"
+      },
+      {
+        "id": "puxada_alta",
+        "folder": "Wide-Grip_Lat_Pulldown",
+        "folderKey": "widegriplatpulldown"
+      },
+      {
+        "id": "puxada_fechada",
+        "folder": "Close-Grip_Front_Lat_Pulldown",
+        "folderKey": "closegripfrontlatpulldown"
+      },
+      {
+        "id": "puxada_frente",
+        "folder": "Wide-Grip_Lat_Pulldown",
+        "folderKey": "widegriplatpulldown"
+      },
+      {
+        "id": "puxada_supinada",
+        "folder": "Underhand_Cable_Pulldowns",
+        "folderKey": "underhandcablepulldowns"
+      },
+      {
+        "id": "puxada_triangulo",
+        "folder": "V-Bar_Pulldown",
+        "folderKey": "vbarpulldown"
+      },
+      {
+        "id": "puxada_unilateral",
+        "folder": "One_Arm_Lat_Pulldown",
+        "folderKey": "onearmlatpulldown"
+      },
+      {
+        "id": "rack_pulls",
+        "folder": "Rack_Pulls",
+        "folderKey": "rackpulls"
+      },
+      {
+        "id": "remada_alta",
+        "folder": "Upright_Barbell_Row",
+        "folderKey": "uprightbarbellrow"
+      },
+      {
+        "id": "remada_alta_halteres",
+        "folder": "Standing_Dumbbell_Upright_Row",
+        "folderKey": "standingdumbbelluprightrow"
+      },
+      {
+        "id": "remada_baixa",
+        "folder": "Seated_Cable_Rows",
+        "folderKey": "seatedcablerows"
+      },
+      {
+        "id": "remada_cavalinho",
+        "folder": "T-Bar_Row_with_Handle",
+        "folderKey": "tbarrowwithhandle"
+      },
+      {
+        "id": "remada_curvada",
+        "folder": "Bent_Over_Barbell_Row",
+        "folderKey": "bentoverbarbellrow"
+      },
+      {
+        "id": "remada_curvada_halteres",
+        "folder": "Bent_Over_Two-Dumbbell_Row",
+        "folderKey": "bentovertwodumbbellrow"
+      },
+      {
+        "id": "remada_curvada_supinada",
+        "folder": "Reverse_Grip_Bent-Over_Rows",
+        "folderKey": "reversegripbentoverrows"
+      },
+      {
+        "id": "remada_landmine",
+        "folder": "Bent_Over_Two-Arm_Long_Bar_Row",
+        "folderKey": "bentovertwoarmlongbarrow"
+      },
+      {
+        "id": "remada_landmine_unilateral",
+        "folder": "One-Arm_Long_Bar_Row",
+        "folderKey": "onearmlongbarrow"
+      },
+      {
+        "id": "remada_unilateral",
+        "folder": "One-Arm_Dumbbell_Row",
+        "folderKey": "onearmdumbbellrow"
+      },
+      {
+        "id": "renegade_row",
+        "folder": "Alternating_Renegade_Row",
+        "folderKey": "alternatingrenegaderow"
+      },
+      {
+        "id": "reverse_fly_band",
+        "folder": "Reverse_Flyes",
+        "folderKey": "reverseflyes"
+      },
+      {
+        "id": "reverse_hyperextension",
+        "folder": "Reverse_Hyperextension",
+        "folderKey": "reversehyperextension"
+      },
+      {
+        "id": "reverse_wrist_curl_standing",
+        "folder": "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+        "folderKey": "palmsdowndumbbellwristcurloverabench"
+      },
+      {
+        "id": "romanian_deadlift_dumbbell",
+        "folder": "Romanian_Deadlift",
+        "folderKey": "romaniandeadlift"
+      },
+      {
+        "id": "rosca_alternada",
+        "folder": "Dumbbell_Alternate_Bicep_Curl",
+        "folderKey": "dumbbellalternatebicepcurl"
+      },
+      {
+        "id": "rosca_concentrada",
+        "folder": "Concentration_Curls",
+        "folderKey": "concentrationcurls"
+      },
+      {
+        "id": "rosca_concentrada_em_pe",
+        "folder": "Standing_Concentration_Curl",
+        "folderKey": "standingconcentrationcurl"
+      },
+      {
+        "id": "rosca_direta",
+        "folder": "Barbell_Curl",
+        "folderKey": "barbellcurl"
+      },
+      {
+        "id": "rosca_direta_halteres",
+        "folder": "Dumbbell_Bicep_Curl",
+        "folderKey": "dumbbellbicepcurl"
+      },
+      {
+        "id": "rosca_inversa",
+        "folder": "Reverse_Barbell_Curl",
+        "folderKey": "reversebarbellcurl"
+      },
+      {
+        "id": "rosca_inversa_polia",
+        "folder": "Reverse_Cable_Curl",
+        "folderKey": "reversecablecurl"
+      },
+      {
+        "id": "rosca_maquina",
+        "folder": "Machine_Bicep_Curl",
+        "folderKey": "machinebicepcurl"
+      },
+      {
+        "id": "rosca_martelo",
+        "folder": "Hammer_Curls",
+        "folderKey": "hammercurls"
+      },
+      {
+        "id": "rosca_martelo_alternada",
+        "folder": "Alternate_Hammer_Curl",
+        "folderKey": "alternatehammercurl"
+      },
+      {
+        "id": "rosca_martelo_inclinada",
+        "folder": "Incline_Hammer_Curls",
+        "folderKey": "inclinehammercurls"
+      },
+      {
+        "id": "rosca_pegada_fechada",
+        "folder": "Barbell_Curl",
+        "folderKey": "barbellcurl"
+      },
+      {
+        "id": "rosca_pegada_larga",
+        "folder": "Wide-Grip_Standing_Barbell_Curl",
+        "folderKey": "widegripstandingbarbellcurl"
+      },
+      {
+        "id": "rosca_polia",
+        "folder": "Cable_Hammer_Curls_-_Rope_Attachment",
+        "folderKey": "cablehammercurlsropeattachment"
+      },
+      {
+        "id": "rosca_scott",
+        "folder": "Preacher_Curl",
+        "folderKey": "preachercurl"
+      },
+      {
+        "id": "rosca_scott_halteres",
+        "folder": "Two-Arm_Dumbbell_Preacher_Curl",
+        "folderKey": "twoarmdumbbellpreachercurl"
+      },
+      {
+        "id": "rosca_scott_polia",
+        "folder": "Cable_Preacher_Curl",
+        "folderKey": "cablepreachercurl"
+      },
+      {
+        "id": "rosca_unilateral_polia",
+        "folder": "Standing_One-Arm_Cable_Curl",
+        "folderKey": "standingonearmcablecurl"
+      },
+      {
+        "id": "rotacao_externa",
+        "folder": "External_Rotation",
+        "folderKey": "externalrotation"
+      },
+      {
+        "id": "rotacao_externa_polia",
+        "folder": "External_Rotation_with_Cable",
+        "folderKey": "externalrotationwithcable"
+      },
+      {
+        "id": "rotary_torso_machine",
+        "folder": "Torso_Rotation",
+        "folderKey": "torsorotation"
+      },
+      {
+        "id": "row_resistance_band",
+        "folder": "Seated_Cable_Rows",
+        "folderKey": "seatedcablerows"
+      },
+      {
+        "id": "scaption",
+        "folder": "Dumbbell_Scaption",
+        "folderKey": "dumbbellscaption"
+      },
+      {
+        "id": "scapular_pull_up",
+        "folder": "Scapular_Pull-Up",
+        "folderKey": "scapularpullup"
+      },
+      {
+        "id": "scissor_kicks",
+        "folder": "Scissor_Kick",
+        "folderKey": "scissorkick"
+      },
+      {
+        "id": "seated_barbell_calf_raise",
+        "folder": "Barbell_Seated_Calf_Raise",
+        "folderKey": "barbellseatedcalfraise"
+      },
+      {
+        "id": "seated_dumbbell_calf_raise",
+        "folder": "Dumbbell_Seated_One-Leg_Calf_Raise",
+        "folderKey": "dumbbellseatedonelegcalfraise"
+      },
+      {
+        "id": "shotgun_row",
+        "folder": "Shotgun_Row",
+        "folderKey": "shotgunrow"
+      },
+      {
+        "id": "shoulder_press_cable_seated",
+        "folder": "Seated_Cable_Shoulder_Press",
+        "folderKey": "seatedcableshoulderpress"
+      },
+      {
+        "id": "side_bends",
+        "folder": "Barbell_Side_Bend",
+        "folderKey": "barbellsidebend"
+      },
+      {
+        "id": "side_lunge",
+        "folder": "Dumbbell_Lunges",
+        "folderKey": "dumbbelllunges"
+      },
+      {
+        "id": "single_leg_squat",
+        "folder": "One_Leg_Barbell_Squat",
+        "folderKey": "onelegbarbellsquat"
+      },
+      {
+        "id": "sit_up",
+        "folder": "3_4_Sit-Up",
+        "folderKey": "34situp"
+      },
+      {
+        "id": "skull_crusher_dumbbell",
+        "folder": "EZ-Bar_Skullcrusher",
+        "folderKey": "ezbarskullcrusher"
+      },
+      {
+        "id": "sled_push",
+        "folder": "Sled_Push",
+        "folderKey": "sledpush"
+      },
+      {
+        "id": "snatch",
+        "folder": "Snatch",
+        "folderKey": "snatch"
+      },
+      {
+        "id": "snatch_deadlift",
+        "folder": "Snatch_Deadlift",
+        "folderKey": "snatchdeadlift"
+      },
+      {
+        "id": "snatch_pull",
+        "folder": "Snatch_Pull",
+        "folderKey": "snatchpull"
+      },
+      {
+        "id": "snatch_shrug",
+        "folder": "Snatch_Shrug",
+        "folderKey": "snatchshrug"
+      },
+      {
+        "id": "spider_curl",
+        "folder": "Spider_Curl",
+        "folderKey": "spidercurl"
+      },
+      {
+        "id": "split_jerk",
+        "folder": "Split_Jerk",
+        "folderKey": "splitjerk"
+      },
+      {
+        "id": "split_squat_halteres",
+        "folder": "Split_Squat_with_Dumbbells",
+        "folderKey": "splitsquatwithdumbbells"
+      },
+      {
+        "id": "standing_abdominal_twist",
+        "folder": "Torso_Rotation",
+        "folderKey": "torsorotation"
+      },
+      {
+        "id": "standing_barbell_calf_raise",
+        "folder": "Standing_Barbell_Calf_Raise",
+        "folderKey": "standingbarbellcalfraise"
+      },
+      {
+        "id": "step_up",
+        "folder": "Barbell_Step_Ups",
+        "folderKey": "barbellstepups"
+      },
+      {
+        "id": "step_up_barbell",
+        "folder": "Barbell_Step_Ups",
+        "folderKey": "barbellstepups"
+      },
+      {
+        "id": "step_up_sideways",
+        "folder": "Barbell_Step_Ups",
+        "folderKey": "barbellstepups"
+      },
+      {
+        "id": "stiff",
+        "folder": "Stiff-Legged_Barbell_Deadlift",
+        "folderKey": "stiffleggedbarbelldeadlift"
+      },
+      {
+        "id": "stiff_halteres",
+        "folder": "Stiff-Legged_Dumbbell_Deadlift",
+        "folderKey": "stiffleggeddumbbelldeadlift"
+      },
+      {
+        "id": "stomach_vacuum",
+        "folder": "Stomach_Vacuum",
+        "folderKey": "stomachvacuum"
+      },
+      {
+        "id": "superman",
+        "folder": "Superman",
+        "folderKey": "superman"
+      },
+      {
+        "id": "supino_declinado",
+        "folder": "Decline_Barbell_Bench_Press",
+        "folderKey": "declinebarbellbenchpress"
+      },
+      {
+        "id": "supino_declinado_leverage",
+        "folder": "Leverage_Decline_Chest_Press",
+        "folderKey": "leveragedeclinechestpress"
+      },
+      {
+        "id": "supino_fechado",
+        "folder": "Close-Grip_Barbell_Bench_Press",
+        "folderKey": "closegripbarbellbenchpress"
+      },
+      {
+        "id": "supino_fechado_halteres",
+        "folder": "Close-Grip_Barbell_Bench_Press",
+        "folderKey": "closegripbarbellbenchpress"
+      },
+      {
+        "id": "supino_inclinado",
+        "folder": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+        "folderKey": "barbellinclinebenchpressmediumgrip"
+      },
+      {
+        "id": "supino_inclinado_halteres",
+        "folder": "Incline_Dumbbell_Press",
+        "folderKey": "inclinedumbbellpress"
+      },
+      {
+        "id": "supino_maquina",
+        "folder": "Leverage_Chest_Press",
+        "folderKey": "leveragechestpress"
+      },
+      {
+        "id": "supino_pegada_larga",
+        "folder": "Barbell_Bench_Press_-_Medium_Grip",
+        "folderKey": "barbellbenchpressmediumgrip"
+      },
+      {
+        "id": "supino_reto",
+        "folder": "Barbell_Bench_Press_-_Medium_Grip",
+        "folderKey": "barbellbenchpressmediumgrip"
+      },
+      {
+        "id": "supino_reto_halteres",
+        "folder": "Dumbbell_Bench_Press",
+        "folderKey": "dumbbellbenchpress"
+      },
+      {
+        "id": "suspended_row",
+        "folder": "Suspended_Row",
+        "folderKey": "suspendedrow"
+      },
+      {
+        "id": "tate_press",
+        "folder": "Tate_Press",
+        "folderKey": "tatepress"
+      },
+      {
+        "id": "tire_flip",
+        "folder": "Tire_Flip",
+        "folderKey": "tireflip"
+      },
+      {
+        "id": "toe_touch",
+        "folder": "Standing_Toe_Touches",
+        "folderKey": "standingtoetouches"
+      },
+      {
+        "id": "trap_bar_deadlift",
+        "folder": "Trap_Bar_Deadlift",
+        "folderKey": "trapbardeadlift"
+      },
+      {
+        "id": "triceps_barra",
+        "folder": "Triceps_Pushdown",
+        "folderKey": "tricepspushdown"
+      },
+      {
+        "id": "triceps_coice",
+        "folder": "Tricep_Dumbbell_Kickback",
+        "folderKey": "tricepdumbbellkickback"
+      },
+      {
+        "id": "triceps_corda",
+        "folder": "Triceps_Pushdown_-_Rope_Attachment",
+        "folderKey": "tricepspushdownropeattachment"
+      },
+      {
+        "id": "triceps_corda_overhead",
+        "folder": "Cable_Rope_Overhead_Triceps_Extension",
+        "folderKey": "cableropeoverheadtricepsextension"
+      },
+      {
+        "id": "triceps_extension_dumbbell",
+        "folder": "Lying_Dumbbell_Tricep_Extension",
+        "folderKey": "lyingdumbbelltricepextension"
+      },
+      {
+        "id": "triceps_frances",
+        "folder": "Lying_Triceps_Press",
+        "folderKey": "lyingtricepspress"
+      },
+      {
+        "id": "triceps_frances_halteres",
+        "folder": "Standing_Dumbbell_Triceps_Extension",
+        "folderKey": "standingdumbbelltricepsextension"
+      },
+      {
+        "id": "triceps_kickback_cable",
+        "folder": "Tricep_Dumbbell_Kickback",
+        "folderKey": "tricepdumbbellkickback"
+      },
+      {
+        "id": "triceps_kickback_resistance_band",
+        "folder": "Tricep_Dumbbell_Kickback",
+        "folderKey": "tricepdumbbellkickback"
+      },
+      {
+        "id": "triceps_maquina",
+        "folder": "Machine_Triceps_Extension",
+        "folderKey": "machinetricepsextension"
+      },
+      {
+        "id": "triceps_overhead_barra",
+        "folder": "Standing_Overhead_Barbell_Triceps_Extension",
+        "folderKey": "standingoverheadbarbelltricepsextension"
+      },
+      {
+        "id": "triceps_supinado_polia",
+        "folder": "Reverse_Grip_Triceps_Pushdown",
+        "folderKey": "reversegriptricepspushdown"
+      },
+      {
+        "id": "triceps_testa",
+        "folder": "EZ-Bar_Skullcrusher",
+        "folderKey": "ezbarskullcrusher"
+      },
+      {
+        "id": "triceps_unilateral_polia",
+        "folder": "Cable_One_Arm_Tricep_Extension",
+        "folderKey": "cableonearmtricepextension"
+      },
+      {
+        "id": "triceps_v_bar",
+        "folder": "Triceps_Pushdown_-_V-Bar_Attachment",
+        "folderKey": "tricepspushdownvbarattachment"
+      },
+      {
+        "id": "upright_row_resistance_band",
+        "folder": "Upright_Row_-_With_Bands",
+        "folderKey": "uprightrowwithbands"
+      },
+      {
+        "id": "voador_peitoral",
+        "folder": "Butterfly",
+        "folderKey": "butterfly"
+      },
+      {
+        "id": "windshield_wipers",
+        "folder": "Hanging_Leg_Raise",
+        "folderKey": "hanginglegraise"
+      },
+      {
+        "id": "wood_chop",
+        "folder": "Standing_Cable_Wood_Chop",
+        "folderKey": "standingcablewoodchop"
+      },
+      {
+        "id": "wrist_curl_cable",
+        "folder": "Cable_Wrist_Curl",
+        "folderKey": "cablewristcurl"
+      },
+      {
+        "id": "wrist_curl_dumbbell",
+        "folder": "Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench",
+        "folderKey": "palmsupdumbbellwristcurloverabench"
+      },
+      {
+        "id": "wrist_curl_hammer_grip",
+        "folder": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+        "folderKey": "palmsupbarbellwristcurloverabench"
+      },
+      {
+        "id": "wrist_extension_band",
+        "folder": "Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+        "folderKey": "palmsdowndumbbellwristcurloverabench"
+      },
+      {
+        "id": "yoke_walk",
+        "folder": "Yoke_Walk",
+        "folderKey": "yokewalk"
+      },
+      {
+        "id": "zercher_squat",
+        "folder": "Zercher_Squats",
+        "folderKey": "zerchersquats"
+      },
+      {
+        "id": "zottman_curl",
+        "folder": "Zottman_Curl",
+        "folderKey": "zottmancurl"
+      }
+    ],
+    "withOneImage": [],
+    "noImages": [],
+    "notMapped": []
+  }
+}
